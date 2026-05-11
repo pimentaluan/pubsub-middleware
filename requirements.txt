@@ -1,0 +1,2 @@
+# Projeto usa apenas bibliotecas padrão do Python.
+# Python recomendado: 3.10+
